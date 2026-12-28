@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
+import LiveFavicon from "@/components/LiveFavicon";
 import { ToastContainer } from "react-toastify";
 
 const geistSans = Geist({
@@ -39,6 +40,7 @@ export default function RootLayout({
           {children}
           <a href="#home"></a>
         </ThemeProvider>
+        <LiveFavicon />
         <ToastContainer theme="dark" hideProgressBar={true} />
       </body>
     </html>
